@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Transform Gallery</title>
+<link rel="stylesheet" href="../styles/main.css">
+<link rel="stylesheet" href="../styles/effects.css">
+<style>
+    .box { width: 100px; height: 100px; background:#007BFF; margin:1rem; display:inline-block; }
+    .rotate45 { transform: rotate(45deg); }
+    .scale2 { transform: scale(2); }
+    .move { transform: translateX(50px); }
+    .origin { transform-origin: top left; transform: rotate(30deg); }
+    .three-d { transform: perspective(200px) rotateY(20deg); }
+    .combined { transform: rotate(10deg) scale(1.2) translateY(10px); }
+    .transition { transition: transform 0.5s; }
+    .transition:hover { transform: scale(1.5); }
+</style>
+</head>
+<body>
+<header><h1>Transforms</h1></header>
+<main class="container">
+    <div class="box rotate45"></div>
+    <div class="box scale2"></div>
+    <div class="box move"></div>
+    <div class="box origin"></div>
+    <div class="box three-d"></div>
+    <div class="box combined"></div>
+    <div class="box transition"></div>
+</main>
+</body>
+</html>

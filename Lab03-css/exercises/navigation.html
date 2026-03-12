@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navigation Menu Styling</title>
+<link rel="stylesheet" href="../styles/main.css">
+<link rel="stylesheet" href="../styles/components.css">
+<style>
+    nav.horizontal a { color: #333; }
+    nav.horizontal a:hover { color: #007BFF; }
+    nav.vertical a { color: #333; }
+    .dropdown-content a { display: block; padding: 0.5rem; }
+    /* simple responsive example */
+    @media (max-width: 600px) {
+        nav.horizontal { flex-direction: column; }
+    }
+</style>
+</head>
+<body>
+<header><h1>Navigation</h1></header>
+<main class="container">
+    <nav class="horizontal">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <div class="dropdown">
+            <a href="#">Services</a>
+            <div class="dropdown-content">
+                <a href="#">Design</a>
+                <a href="#">Development</a>
+            </div>
+        </div>
+        <a href="#">Contact</a>
+    </nav>
+</main>
+</body>
+</html>

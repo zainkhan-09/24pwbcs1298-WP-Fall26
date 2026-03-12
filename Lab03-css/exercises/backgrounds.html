@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Gallery</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <style>
+        .solid { background-color: #ffcc00; padding: 2rem; margin: 1rem 0; }
+        .img-repeat { background: url('../images/backgrounds/pattern.jpg') repeat; padding: 4rem; }
+        .img-no-repeat { background: url('../images/backgrounds/landscape.jpg') no-repeat center/cover; height: 200px; }
+        .gradient-linear { background: linear-gradient(90deg, #ff7e5f, #feb47b); padding: 2rem; }
+        .gradient-radial { background: radial-gradient(circle, #66ccff, #0066cc); padding: 2rem; }
+        .multi-layer { background: url('../images/backgrounds/overlay.png') center/contain no-repeat, linear-gradient(to right, #333, #666); padding: 4rem; color: white; }
+        .blend { background: url('../images/backgrounds/landscape.jpg') center/cover; background-blend-mode: multiply; color: white; padding: 4rem; }
+    </style>
+</head>
+<body>
+    <header><h1>Background Gallery</h1></header>
+    <main class="container">
+        <div class="solid">Solid color background</div>
+        <div class="img-repeat">Image background with repeat</div>
+        <div class="img-no-repeat">Image no repeat (cover)</div>
+        <div class="gradient-linear">Linear gradient</div>
+        <div class="gradient-radial">Radial gradient</div>
+        <div class="multi-layer">Multiple layers</div>
+        <div class="blend">Blend mode</div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors Practice</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <style>
+        /* basic selectors */
+        h2 { color: #007BFF; }
+        .highlight { background-color: yellow; }
+        #unique { font-weight: bold; }
+        p { margin-bottom: 1rem; }
+        nav a { color: darkgreen; }
+
+        /* attribute selectors */
+        a[target="_blank"] { color: orange; }
+        input[type="text"] { border: 1px solid #ccc; }
+        img[alt] { border: 2px solid #333; }
+
+        /* combinators */
+        .container > p { padding-left: 1rem; }
+        .container p + p { margin-top: 0; }
+        .list-item ~ .list-item { color: gray; }
+        article ul li:first-child { font-style: italic; }
+
+        /* pseudo-classes */
+        a:hover { text-decoration: underline; }
+        li:nth-child(odd) { background: #f9f9f9; }
+        li:nth-child(even) { background: #e9e9e9; }
+        input:focus { outline: 2px solid #007BFF; }
+        button:disabled { opacity: 0.5; }
+
+        /* pseudo-elements */
+        h1::before { content: "🔥 "; }
+        p::first-letter { font-size: 2rem; color: #c00; }
+    </style>
+</head>
+<body>
+    <header><h1>Selectors Practice</h1></header>
+    <main class="container">
+        <p>This page demonstrates CSS selector types.</p>
+        <h2 id="unique">Basic Selectors</h2>
+        <p class="highlight">Paragraph with class.</p>
+        <p>Another paragraph.</p>
+        <nav>
+            <a href="#" target="_blank">External link</a>
+            <a href="#">Internal link</a>
+        </nav>
+
+        <section class="container">
+            <p>Child paragraph</p>
+            <p>Another child</p>
+            <span class="list-item">Item 1</span>
+            <span class="list-item">Item 2</span>
+            <span class="list-item">Item 3</span>
+            <article>
+                <ul>
+                    <li>First</li>
+                    <li>Second</li>
+                </ul>
+            </article>
+        </section>
+
+        <h2>Forms and Inputs</h2>
+        <input type="text" placeholder="text input">
+        <input type="checkbox" id="cb"><label for="cb">Check me</label>
+        <button disabled>Disabled button</button>
+    </main>
+</body>
+</html>
