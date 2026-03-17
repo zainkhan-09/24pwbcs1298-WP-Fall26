@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* typography.css - fonts and text utilities */
 
 /* Google fonts imports (examples) */
@@ -28,3 +29,35 @@ h2 {
 .no-decoration {
     text-decoration: none;
 }
+=======
+/* typography.css - fonts and text utilities */
+
+/* Google fonts imports (examples) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+h1 {
+    font-family: 'Lobster', cursive;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.no-decoration {
+    text-decoration: none;
+}
+>>>>>>> 7d0979ccada040c12e200fe28824328e7dd37d30

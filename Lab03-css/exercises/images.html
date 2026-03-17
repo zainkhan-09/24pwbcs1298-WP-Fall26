@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -45,4 +46,53 @@
         </div>
     </main>
 </body>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Styling Portfolio</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <style>
+        .round { border-radius: 8px; }
+        .circle { width: 150px; height: 150px; border-radius: 50%; }
+        .border { border: 3px solid #007BFF; }
+        .shadow { box-shadow: 0 4px 8px rgba(0,0,0,0.3); }
+        .hover-scale:hover { transform: scale(1.1); transition: transform 0.3s; }
+        .filter { filter: grayscale(100%); }
+        .overlay {
+            position: relative;
+            display: inline-block;
+        }
+        .overlay img { display: block; }
+        .overlay .text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0,0,0,0.5);
+            color: white;
+            padding: 0.5rem;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .overlay:hover .text { opacity: 1; }
+    </style>
+</head>
+<body>
+    <header><h1>Image Styling Portfolio</h1></header>
+    <main class="container">
+        <img src="../images/gallery/Cat.jpg" alt="" class="round shadow">
+        <img src="../images/gallery/Elephant.jpg" alt="" class="circle border">
+        <img src="../images/gallery/Loin.jpg" alt="" class="filter hover-scale">
+
+        <div class="overlay">
+            <img src="../images/gallery/Tiger.jpg" alt="">
+            <div class="text">Overlay text</div>
+        </div>
+    </main>
+</body>
+>>>>>>> 7d0979ccada040c12e200fe28824328e7dd37d30
 </html>
