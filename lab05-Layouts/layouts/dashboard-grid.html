@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Grid</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/grid.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Dashboard Grid</h1>
+    <p class="lead">Responsive dashboard layout using CSS Grid.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section class="grid-demo" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+      <div>
+        <h3>Stats</h3>
+        <p>Daily metrics and quick numbers.</p>
+      </div>
+      <div>
+        <h3>Chart</h3>
+        <p>Placeholder for chart content.</p>
+      </div>
+      <div>
+        <h3>Activity</h3>
+        <p>Recent activity feed.</p>
+      </div>
+      <div>
+        <h3>Notifications</h3>
+        <p>Important alerts and system messages.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Dashboard Grid</p>
+  </footer>
+</body>
+</html>

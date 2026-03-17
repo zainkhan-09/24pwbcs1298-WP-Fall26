@@ -1,0 +1,39 @@
+/* Display property exercise styles */
+
+.display-demo {
+  border: 1px solid rgba(0,0,0,0.12);
+  padding: 1rem;
+  background: rgba(0, 102, 204, 0.06);
+}
+
+.display-demo > * {
+  margin: 0.5rem 0;
+  padding: 0.6rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 0.25rem;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Display variants */
+.demo-inline {
+  display: inline;
+  background: rgba(225, 178, 217, 0.35);
+}
+
+.demo-inline-block {
+  display: inline-block;
+  width: 160px;
+}
+
+.demo-block {
+  display: block;
+  width: 100%;
+}
+
+.demo-none {
+  display: none;
+}
+
+.demo-visually-hidden {
+  visibility: hidden;
+}

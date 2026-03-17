@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Positioning Exercises</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/position.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Positioning Exercises</h1>
+    <p class="lead">Practice static, relative, absolute, fixed, and sticky positioning.</p>
+  </header>
+
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section class="position-demo">
+      <h2>Relative &amp; Absolute</h2>
+      <div class="relative">
+        <p>A relative container can be the containing block for an absolute child.</p>
+        <div class="absolute">Absolute positioned box</div>
+      </div>
+
+      <h2>Fixed Position</h2>
+      <p>Fixed positioned elements stay in the viewport.</p>
+      <div class="fixed">Fixed box (bottom-right)</div>
+
+      <h2>Sticky Position</h2>
+      <p>Scroll the page to see the sticky element stick to the top.</p>
+      <div style="height: 800px; padding: 1rem; background: rgba(0,0,0,0.04);">
+        <div class="sticky">Sticky element</div>
+        <p>Scroll content here ...</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Positioning</p>
+  </footer>
+</body>
+</html>

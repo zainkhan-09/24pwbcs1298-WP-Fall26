@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Mixed Layout</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/flexbox.css" />
+  <link rel="stylesheet" href="../styles/grid.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Portfolio Mixed Layout</h1>
+    <p class="lead">Combining grid and flexbox for a responsive portfolio gallery.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section>
+      <h2>Project Gallery</h2>
+      <div class="grid-demo" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+        <div>
+          <h3>Project One</h3>
+          <p>Use flexbox inside each card to align actions.</p>
+          <div class="flex-demo" style="justify-content: space-between; padding: 0.5rem; background: rgba(0,0,0,0.04);">
+            <span>View</span><span>Edit</span>
+          </div>
+        </div>
+        <div>
+          <h3>Project Two</h3>
+          <p>Grid adapts to screen size, stacking on mobile.</p>
+          <div class="flex-demo" style="justify-content: space-between; padding: 0.5rem; background: rgba(0,0,0,0.04);">
+            <span>View</span><span>Edit</span>
+          </div>
+        </div>
+        <div>
+          <h3>Project Three</h3>
+          <p>Mixing layout methods keeps components composable.</p>
+          <div class="flex-demo" style="justify-content: space-between; padding: 0.5rem; background: rgba(0,0,0,0.04);">
+            <span>View</span><span>Edit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Portfolio Mixed Layout</p>
+  </footer>
+</body>
+</html>

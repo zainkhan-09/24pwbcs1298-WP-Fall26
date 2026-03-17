@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio Styling</title>
+<link rel="stylesheet" href="../styles/main.css">
+<link rel="stylesheet" href="../styles/typography.css">
+<link rel="stylesheet" href="../styles/components.css">
+<style>
+    .portfolio-header { text-align: center; padding: 2rem; background: #007BFF; color: white; }
+    .portfolio-nav a { margin: 0 1rem; color: white; }
+    .portfolio-content { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .portfolio-content img { max-width: 100%; border-radius: 8px; }
+    @media (max-width:600px) { .portfolio-content { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="portfolio-header">
+    <h1>My Portfolio</h1>
+    <nav class="portfolio-nav">
+        <a href="#">Home</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+<main class="container portfolio-content">
+    <div class="card">
+        <img src="../images/gallery/Cat.jpg" alt="">
+        <h3>Project 1</h3>
+    </div>
+    <div class="card">
+        <img src="../images/gallery/Elephant.jpg" alt="">
+        <h3>Project 2</h3>
+    </div>
+</main>
+</body>
+</html>

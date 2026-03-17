@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Float Layout Exercises</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/float.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Float Layout Exercises</h1>
+    <p class="lead">Practice floats, clearing, and responsive float-based columns.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section class="float-demo clearfix">
+      <h2>Float an image with text wrap</h2>
+      <img src="https://picsum.photos/180/120?random=2" alt="Sample" class="float-left" />
+      <p>Floated images allow text to wrap around them. This is a common pattern in magazine-style layouts.</p>
+      <p>Use <code>float: left</code> or <code>float: right</code> to control flow, and clear floats to avoid collapse.</p>
+    </section>
+
+    <section class="float-demo clearfix">
+      <h2>Two-column float layout</h2>
+      <div class="float-cols">
+        <div>
+          <h3>Column A</h3>
+          <p>Column content with float rules. This layout will stack on smaller screens.</p>
+        </div>
+        <div>
+          <h3>Column B</h3>
+          <p>Use a clearfix or overflow hack on the parent to prevent float collapse.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Float Exercises</p>
+  </footer>
+</body>
+</html>

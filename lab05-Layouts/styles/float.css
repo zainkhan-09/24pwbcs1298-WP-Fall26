@@ -1,0 +1,52 @@
+/* Float layout exercises */
+
+.float-demo {
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px dashed rgba(0,0,0,0.2);
+}
+
+.float-demo img {
+  max-width: 100%;
+  height: auto;
+  margin: 0 1rem 1rem 0;
+}
+
+.float-left {
+  float: left;
+  width: 48%;
+  margin-right: 2%;
+}
+
+.float-right {
+  float: right;
+  width: 48%;
+  margin-left: 2%;
+}
+
+/* Two and three column float layouts */
+.float-cols {
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+.float-cols > div {
+  float: left;
+  width: 32%;
+  margin-right: 2%;
+  background: rgba(0, 102, 204, 0.08);
+  padding: 1rem;
+  border-radius: 0.4rem;
+}
+
+.float-cols > div:last-child {
+  margin-right: 0;
+}
+
+@media (max-width: 768px) {
+  .float-cols > div {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem;
+  }
+}

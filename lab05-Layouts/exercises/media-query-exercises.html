@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Query Exercises</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/media-queries.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Media Query Exercises</h1>
+    <p class="lead">Learn breakpoints, orientation queries, and prefers-* features.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section class="media-demo">
+      <h3>Common breakpoints</h3>
+      <div class="breakpoint">Mobile default styling</div>
+      <div class="breakpoint">Tablet styling at <code>min-width: 768px</code></div>
+      <div class="breakpoint">Desktop styling at <code>min-width: 1024px</code></div>
+    </section>
+
+    <section class="media-demo" style="margin-top: 1.5rem;">
+      <h3>Orientation &amp; preferences</h3>
+      <p>Rotate your device to see how layout changes with <code>orientation</code>.</p>
+      <p>Try switching system theme to trigger <code>prefers-color-scheme</code>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Media Queries</p>
+  </footer>
+</body>
+</html>

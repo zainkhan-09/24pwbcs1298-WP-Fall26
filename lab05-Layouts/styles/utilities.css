@@ -1,0 +1,32 @@
+/* Utility helper classes */
+
+.u-mb-sm {
+  margin-bottom: 0.75rem;
+}
+.u-mb-md {
+  margin-bottom: 1.25rem;
+}
+.u-text-center {
+  text-align: center;
+}
+
+/* Responsive show/hide helpers */
+.show-sm {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .show-sm {
+    display: block;
+  }
+}
+
+.hide-lg {
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .hide-lg {
+    display: none;
+  }
+}

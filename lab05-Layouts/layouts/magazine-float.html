@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magazine Layout (Float)</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/float.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Magazine Layout (Float)</h1>
+    <p class="lead">Float-based responsive magazine layout with sidebar and hero image.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <article class="float-demo clearfix">
+      <img src="https://picsum.photos/520/280?random=1" alt="Magazine hero" class="float-left" />
+      <h2>Float-based article</h2>
+      <p>This layout uses floats to wrap text around an image. The <code>.clearfix</code> utility ensures the container expands to hold floated children.</p>
+      <p>The layout adapts to smaller viewports using media queries defined in <code>responsive.css</code>.</p>
+
+      <div class="float-cols">
+        <div>
+          <h3>Column One</h3>
+          <p>Using floats for multi-column text blocks requires clearing or an overflow hack to prevent collapse.</p>
+        </div>
+        <div>
+          <h3>Column Two</h3>
+          <p>On mobile, the columns stack thanks to the media query that resets floating behavior.</p>
+        </div>
+        <div>
+          <h3>Column Three</h3>
+          <p>Float layouts are still useful for simple cases where Flexbox or Grid is not available.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Float Layout Demo</p>
+  </footer>
+</body>
+</html>

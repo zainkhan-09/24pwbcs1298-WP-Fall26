@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox Exercises</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/flexbox.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Flexbox Exercises</h1>
+    <p class="lead">Practice flex container and flex item properties for responsive layouts.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section>
+      <h2>Flex Container Properties</h2>
+      <div class="flex-demo" style="flex-wrap: wrap; justify-content: center; align-items: center;">
+        <div style="flex: 0 0 140px;">Item 1</div>
+        <div style="flex: 1 1 180px;">Item 2 (grow)</div>
+        <div style="flex: 0 0 140px;">Item 3</div>
+      </div>
+      <p>Use <code>justify-content</code> and <code>align-items</code> to control alignment.</p>
+    </section>
+
+    <section>
+      <h2>Flex Item Properties</h2>
+      <p>Use <code>flex-grow</code>, <code>flex-shrink</code>, and <code>flex-basis</code> to control sizing.</p>
+      <div class="flex-demo" style="align-items: flex-start;">
+        <div style="flex: 1 1 120px;">Grow</div>
+        <div style="flex: 2 1 120px;">Grow more</div>
+        <div style="flex: 1 0 120px;">No shrink</div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Flexbox</p>
+  </footer>
+</body>
+</html>

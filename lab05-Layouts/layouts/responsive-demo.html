@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Demo</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/media-queries.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Responsive Design Demo</h1>
+    <p class="lead">Media queries, mobile-first layout, and breakpoint helpers.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section class="media-demo">
+      <h3>Media Query Breakpoints</h3>
+      <div class="breakpoint">
+        <strong>Mobile</strong> (default): simple stacked layout.
+      </div>
+      <div class="breakpoint">
+        <strong>Tablet (≥768px)</strong>: layout expands, typography scales.
+      </div>
+      <div class="breakpoint">
+        <strong>Desktop (≥1024px)</strong>: more spacing, larger font.
+      </div>
+    </section>
+
+    <section class="u-mt-md">
+      <h3>Responsive Utility Classes</h3>
+      <p class="hide-sm">Hidden on small screens, shown on tablet and above.</p>
+      <p class="show-sm">Shown on small screens, hidden on large screens.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Responsive Demo</p>
+  </footer>
+</body>
+</html>

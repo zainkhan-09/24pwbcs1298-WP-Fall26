@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holy Grail Comparison</title>
+  <link rel="stylesheet" href="../styles/base.css" />
+  <link rel="stylesheet" href="../styles/flexbox.css" />
+  <link rel="stylesheet" href="../styles/grid.css" />
+  <link rel="stylesheet" href="../styles/float.css" />
+  <link rel="stylesheet" href="../styles/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Holy Grail Layout Comparison</h1>
+    <p class="lead">Compare float, flexbox, and grid implementations of the holy grail layout.</p>
+  </header>
+  <main class="container">
+    <nav class="u-mb-md">
+      <a href="../index.html">← Back to index</a>
+    </nav>
+
+    <section>
+      <h2>Float-based Holy Grail (Responsive)</h2>
+      <div class="float-demo clearfix">
+        <aside class="float-left" style="width: 22%; background: rgba(255,219,88,0.2); padding: 1rem;">Sidebar</aside>
+        <main style="margin-left: 24%; margin-right: 22%; padding: 1rem; background: rgba(0, 119, 255, 0.08);">Main content area with floats.</main>
+        <aside class="float-right" style="width: 22%; background: rgba(98, 172, 255, 0.15); padding: 1rem;">Right sidebar</aside>
+      </div>
+    </section>
+
+    <section>
+      <h2>Flexbox Holy Grail (Mobile‑first)</h2>
+      <div class="flex-demo" style="flex-wrap: wrap;">
+        <aside style="flex: 0 0 220px; background: rgba(255, 155, 155, 0.2); padding:1rem;">Left</aside>
+        <main style="flex: 1 1 360px; background: rgba(155, 255, 155, 0.2); padding:1rem;">Main</main>
+        <aside style="flex: 0 0 220px; background: rgba(155, 155, 255, 0.2); padding:1rem;">Right</aside>
+      </div>
+      <p class="u-mb-md">Flexbox makes it easy to change the direction/order for smaller screens using <code>flex-direction</code>.</p>
+    </section>
+
+    <section>
+      <h2>Grid Holy Grail (Grid Areas)</h2>
+      <div class="grid-areas-demo">
+        <header class="header" style="padding:1rem; background: rgba(255, 255, 255, 0.8);">Header</header>
+        <main class="main" style="padding:1rem;">Main content (Grid area)</main>
+        <aside class="sidebar" style="padding:1rem;">Sidebar</aside>
+        <footer class="footer" style="padding:1rem; background: rgba(255, 255, 255, 0.8);">Footer</footer>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Lab 05/06 — Holy Grail Comparison</p>
+  </footer>
+</body>
+</html>
